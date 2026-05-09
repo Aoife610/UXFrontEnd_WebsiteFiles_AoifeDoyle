@@ -39,6 +39,7 @@
   <div class="progress-bar"></div>
 </div>
 
+
 <main class="container contact-section">
 
   <div class="row g-5 align-items-stretch">
@@ -78,13 +79,20 @@
     <!-- RIGHT SIDE -->
     <div class="col-lg-7">
 
-      <form id="contactForm" class="contact-form">
+    <form 
+     id="contactForm"
+     class="contact-form"
+     action="https://api.web3forms.com/submit"
+     method="POST"
+    >
+
+    <input type="hidden" name="access_key" value="487d522c-97f2-4ca8-93d5-79a719f3d0a4">
 
         <div class="row">
 
           <div class="col-md-6 mb-4">
             <label class="form-label">First Name</label>
-            <input type="text" name="firstName" class="form-control" placeholder="First name" required>
+            <input type="text" name="name" class="form-control" placeholder="First name" required>
           </div>
 
           <div class="col-md-6 mb-4">
