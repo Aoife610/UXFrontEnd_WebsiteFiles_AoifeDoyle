@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="">
+    <meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors">
+    <meta name="generator" content="Hugo 0.80.0">
+    <title>Starter Template · Bootstrap</title>
+     <!-- Fontawesome Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" rel="stylesheet">
+    <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;600&display=swap" rel="stylesheet">
+    <!-- Bootstrap core CSS -->
+<link href="css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom styles for this template -->
+    <link href="mystyle.css" rel="stylesheet">
+  </head>
+  <body>
+    
+  <div id="navbar">
+  <a href="index.html" id="logo">Daniel Roberts | Architect</a>
+
+  <!-- Hamburger button -->
+  <div id="menu-toggle">
+    <i class="fa-solid fa-bars"></i>
+  </div>
+
+  <!-- Nav links -->
+  <div id="navbar-right">
+    <a href="index.html">Home</a>
+    <a class="active" href="projects.html">Projects</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <div class="progress-bar"></div>
+</div>
+
+<main class="container">
+  <div class="starter-template text-center paper-header" style="margin-bottom: 80px;">
+    <h2>My Projects</h2>
+    <p class="lead">Here you will find a collection of my past projects.</p>
+  </div>
+
+  <div id="project1" class="project-card mt-5 mb-4">
+  <h4 class="fw-light">Project 1: Cape Clear</h4>
+  <p>
+    This water tower and educational building was designed with issues such as 
+    a declining population and economic hard-ship on the island in mind.
+  </p>
+</div>
+  <div class="row mt-5">
+  <div class="col-md-4 mb-4">
+    <img src="images/Modalpic1.jpg" class="img-fluid gallery-img" onclick="openModal();currentSlide(1)">
+  </div>
+  <div class="col-md-4 mb-4">
+    <img src="images/Modalpic2.jpg" class="img-fluid gallery-img" onclick="openModal();currentSlide(2)">
+  </div>
+  <div class="col-md-4 mb-4">
+    <img src="images/Modalpic3.jpg" class="img-fluid gallery-img" onclick="openModal();currentSlide(3)">
+  </div>
+   <div class="col-md-4 mb-4">
+    <img src="images/Modalpic4.jpg" class="img-fluid gallery-img" onclick="openModal();currentSlide(4)">
+  </div>
+   <div class="col-md-4 mb-4">
+    <img src="images/Modalpic5.jpg" class="img-fluid gallery-img" onclick="openModal();currentSlide(5)">
+  </div>
+   <div class="col-md-4 mb-4">
+    <img src="images/Modalpic6.jpg" class="img-fluid gallery-img" onclick="openModal();currentSlide(6)">
+  </div>
+</div>
+
+ <div id="project2" class="project-card mt-5 mb-4">
+  <h4 class="fw-light">Project 2: Bandon Community Centre</h4>
+  <p>
+    In a town suffering from a lack of public and green spaces, this project 
+    was designed to promote cultural exchange and community development.
+  </p>
+</div>
+  <div class="row mt-5">
+  <div class="col-md-4 mb-4">
+    <img src="images/Modalpic7.jpg" class="img-fluid gallery-img" onclick="openModal();currentSlide(7)">
+  </div>
+  <div class="col-md-4 mb-4">
+    <img src="images/Modalpic8.jpg" class="img-fluid gallery-img" onclick="openModal();currentSlide(8)">
+  </div>
+  <div class="col-md-4 mb-4">
+    <img src="images/Modalpic9.jpg" class="img-fluid gallery-img" onclick="openModal();currentSlide(9)">
+  </div>
+  <div class="col-md-4 mb-4">
+    <img src="images/Modalpic10.jpg" class="img-fluid gallery-img" onclick="openModal();currentSlide(10)">
+  </div>
+  <div class="col-md-4 mb-4">
+    <img src="images/Modalpic11.jpg" class="img-fluid gallery-img" onclick="openModal();currentSlide(11)">
+  </div>
+  <div class="col-md-4 mb-4">
+    <img src="images/Modalpic12.jpg" class="img-fluid gallery-img" onclick="openModal();currentSlide(12)">
+  </div>
+</div>
+
+ <div id="project3" class="project-card mt-5 mb-4">
+  <h4 class="fw-light">Project 3: Personal Projects</h4>
+  <p>
+    This section presents a series of photos highlighting my personal architectural interests 
+    and curiosities.
+  </p>
+</div>
+  <div class="row mt-5">
+  <div class="col-md-4 mb-4">
+    <img src="images/Modalpic13.jpg" class="img-fluid gallery-img" onclick="openModal();currentSlide(13)">
+  </div>
+  <div class="col-md-4 mb-4">
+    <img src="images/Modalpic14.jpg" class="img-fluid gallery-img" onclick="openModal();currentSlide(14)">
+  </div>
+  <div class="col-md-4 mb-4">
+    <img src="images/Modalpic15.jpg" class="img-fluid gallery-img" onclick="openModal();currentSlide(15)">
+  </div>
+</div>
+
+
+<!-- Lightbox Modal -->
+<div id="lightboxModal" class="lightbox-modal">
+  <span class="close">&times;</span>
+
+  <div class="lightbox-content">
+
+    <div class="lightbox-slide">
+      <img src="images/Modalpic1.jpg" class="lightbox-img">
+    </div>
+
+    <div class="lightbox-slide">
+      <img src="images/Modalpic2.jpg" class="lightbox-img">
+    </div>
+
+    <div class="lightbox-slide">
+      <img src="images/Modalpic3.jpg" class="lightbox-img">
+    </div>
+
+     <div class="lightbox-slide">
+      <img src="images/Modalpic4.jpg" class="lightbox-img">
+    </div>
+
+     <div class="lightbox-slide">
+      <img src="images/Modalpic5.jpg" class="lightbox-img">
+    </div>
+
+     <div class="lightbox-slide">
+      <img src="images/Modalpic6.jpg" class="lightbox-img">
+    </div>
+
+       <div class="lightbox-slide">
+      <img src="images/Modalpic7.jpg" class="lightbox-img">
+    </div>
+
+       <div class="lightbox-slide">
+      <img src="images/Modalpic8.jpg" class="lightbox-img">
+    </div>
+
+       <div class="lightbox-slide">
+      <img src="images/Modalpic9.jpg" class="lightbox-img">
+    </div>
+
+    <div class="lightbox-slide">
+      <img src="images/Modalpic10.jpg" class="lightbox-img">
+    </div>
+
+    <div class="lightbox-slide">
+      <img src="images/Modalpic11.jpg" class="lightbox-img">
+    </div>
+
+    <div class="lightbox-slide">
+      <img src="images/Modalpic12.jpg" class="lightbox-img">
+    </div>
+
+    <div class="lightbox-slide">
+      <img src="images/Modalpic13.jpg" class="lightbox-img">
+    </div>
+
+    <div class="lightbox-slide">
+      <img src="images/Modalpic14.jpg" class="lightbox-img">
+    </div>
+
+    <div class="lightbox-slide">
+      <img src="images/Modalpic15.jpg" class="lightbox-img">
+    </div>
+
+    <!-- Controls -->
+    <a class="lightbox-prev" onclick="plusSlides(-1)">&#10094;</a>
+    <a class="lightbox-next" onclick="plusSlides(1)">&#10095;</a>
+
+  </div>
+</div>
+
+</main><!-- /.container -->
+<footer class="text-center fs-7">
+  <div class="container text-start">
+  <div class="row">
+    <div class="col-md">
+    <h6>Daniel Roberts | Architect</h6>
+    <hr>
+    <p class="text-black fs-6">My portfolio of past and current work</p>
+    </div>
+    <div class="col-md">
+      <p class="text-black fs-7 text-center"></p>
+    </div>
+    <div class="col-md text-end">
+      <h6>Contact Me</h6>
+      <hr>
+      <p class="text-black fs-6"> Socials: <a href="https://www.facebook.com/"><i class="text-black fa-brands fa-facebook"></i></a> 
+        <a href="https://ie.linkedin.com/"><i class="text-black fa-brands fa-linkedin"></i></a> 
+      <br> Tel: +353123456789 <br> Email: droberts@gmail.com </p>
+    </div>
+  </div>
+</div>
+<br> Copyright © 2026 Daniel Roberts. All rights reserved. </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="myjavascript.js" defer></script>
+    
+<div class="cursor"></div>
+<button id="backToTop">↑</button>
+  </body>
+</html>
